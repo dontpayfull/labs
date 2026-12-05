@@ -65,10 +65,11 @@
   <h1>Your AI agents keep working,<br><span>even when the editor closes.</span></h1>
   <p class="lead">A VS Code and Cursor extension. Its terminals run in tmux, and the sidebar shows which agent is working, which one waits for you, and what each one said last.</p>
   <div class="cta">
-    <a class="btn primary" href="#install">Install</a>
-    <a class="btn ghost" href="https://github.com/dontpayfull/ai-terminal-sessions"><svg class="ico" aria-hidden="true"><use href="/labs/assets/icons.svg#github"/></svg>View on GitHub</a>
+    <a class="badge" href="https://marketplace.visualstudio.com/items?itemName=visul.terminal-sessions"><img class="ico" src="/labs/terminal-sessions/img/vscode.svg" width="18" height="18" alt=""><span><small>Get it for VS Code</small>VS Code Marketplace</span></a>
+    <a class="badge" href="https://open-vsx.org/extension/visul/terminal-sessions"><img class="ico" src="/labs/terminal-sessions/img/openvsx.svg" width="18" height="18" alt=""><span><small>For Cursor, Windsurf, VSCodium</small>Open VSX</span></a>
+    <a class="badge" href="https://github.com/dontpayfull/ai-terminal-sessions"><svg class="ico" aria-hidden="true"><use href="/labs/assets/icons.svg#github"/></svg><span><small>Free and open source</small>GitHub</span></a>
   </div>
-  <p class="note">Free and open source · Claude Code, Codex, Antigravity, Grok and OpenCode · macOS, Linux, WSL, Remote-SSH</p>
+  <p class="note">Claude Code, Codex, Antigravity, Grok and OpenCode · macOS, Linux, WSL, Remote-SSH</p>
   <img class="shot" src="/labs/terminal-sessions/img/sidebar.webp" width="1280" height="800" alt="The editor with the Terminal Sessions sidebar: one Claude session running the tests, one waiting for an answer, and the terminal tab list with four agents and three servers grouped by separators" fetchpriority="high">
 </div>
 
@@ -128,10 +129,20 @@
 <section id="install"><div class="wrap">
   <h2>Install</h2>
   <p class="sub">It needs VS Code 1.98 or newer (or Cursor, Windsurf, VSCodium on that base) and tmux on the machine where the workspace runs.</p>
+  <div class="get">
+    <div class="get-card">
+      <h3>VS Code</h3>
+      <p class="stores"><a class="store" href="vscode:extension/visul.terminal-sessions"><img class="ico" src="/labs/terminal-sessions/img/vscode.svg" width="18" height="18" alt="">Install in VS Code</a><a class="store" href="https://marketplace.visualstudio.com/items?itemName=visul.terminal-sessions">VS Code Marketplace</a></p>
+      <p class="cmd"><code>code --install-extension visul.terminal-sessions</code></p>
+    </div>
+    <div class="get-card">
+      <h3>Cursor, Windsurf, VSCodium</h3>
+      <p class="stores"><a class="store" href="cursor:extension/visul.terminal-sessions"><img class="ico" src="/labs/terminal-sessions/img/cursor.svg" width="18" height="18" alt="">Install in Cursor</a><a class="store" href="https://open-vsx.org/extension/visul/terminal-sessions"><img class="ico" src="/labs/terminal-sessions/img/openvsx.svg" width="18" height="18" alt="">Open VSX</a></p>
+      <p class="cmd"><code>cursor --install-extension visul.terminal-sessions</code></p>
+    </div>
+  </div>
   <table class="install">
-    <caption class="sr-only">Where to install Terminal Sessions for each editor</caption>
-    <tr><th scope="row">VS Code</th><td><a href="https://marketplace.visualstudio.com/items?itemName=visul.terminal-sessions">VS Code Marketplace</a><br><code>code --install-extension visul.terminal-sessions</code></td></tr>
-    <tr><th scope="row">Cursor, Windsurf, VSCodium</th><td><a href="https://open-vsx.org/extension/visul/terminal-sessions">Open VSX</a><br><code>cursor --install-extension visul.terminal-sessions</code></td></tr>
+    <caption class="sr-only">How to install tmux</caption>
     <tr><th scope="row">tmux</th><td><code>brew install tmux</code> (macOS)<br><code>sudo apt install tmux</code> (Debian, Ubuntu) or <code>sudo dnf install tmux</code> (Fedora)</td></tr>
   </table>
   <ol class="steps" role="list">
