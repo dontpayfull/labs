@@ -8,6 +8,8 @@ Plain HTML and CSS, no build step.
 | `labs/index.html` | `/labs`: the Labs hub |
 | `labs/ainotate/index.html` | `/labs/ainotate`: AInotate product page (`#install`, `#get-started`, `#faq`) |
 | `labs/ainotate/legal/index.html` | `/labs/ainotate/legal`: privacy (`#privacy`) and terms (`#terms`) |
+| `labs/global-price-parser/index.html` | `/labs/global-price-parser`: Global Price Parser product page |
+| `labs/terminal-sessions/index.html` | `/labs/terminal-sessions`: Terminal Sessions product page (`#install`, `#faq`); images from `dontpayfull/ai-terminal-sessions/media/screenshots` |
 | `labs/assets/` | shared CSS and the self-hosted Inter variable font (SIL OFL, see `Inter-LICENSE.txt`) |
 | `labs/ainotate/img/` | AInotate logo and WebP screenshots, taken from `dontpayfull/AInotate/docs` |
 

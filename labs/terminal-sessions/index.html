@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terminal Sessions: persistent terminals for your AI coding agents | DontPayFull Labs</title>
+<meta name="description" content="Free VS Code and Cursor extension. Its terminals run in tmux, so Claude Code, Codex, Antigravity, Grok and OpenCode keep working when the editor closes, and the sidebar shows which agent needs you.">
+<link rel="canonical" href="https://www.dontpayfull.com/labs/terminal-sessions/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DontPayFull Labs">
+<meta property="og:title" content="Terminal Sessions: your AI agents keep working when the editor closes">
+<meta property="og:description" content="Persistent terminals and live agent state for Claude Code, Codex, Antigravity, Grok and OpenCode in VS Code and Cursor.">
+<meta property="og:url" content="https://www.dontpayfull.com/labs/terminal-sessions/">
+<meta property="og:image" content="https://www.dontpayfull.com/labs/terminal-sessions/img/sidebar.webp">
+<link rel="preload" href="/labs/assets/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/labs/assets/labs.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["SoftwareSourceCode", "SoftwareApplication"],
+      "name": "AI Terminal Sessions",
+      "alternateName": "Terminal Sessions",
+      "description": "VS Code and Cursor extension that runs persistent terminals in tmux and shows the live state of Claude Code, Codex, Antigravity, Grok and OpenCode sessions.",
+      "url": "https://www.dontpayfull.com/labs/terminal-sessions/",
+      "codeRepository": "https://github.com/dontpayfull/ai-terminal-sessions",
+      "programmingLanguage": "TypeScript",
+      "runtimePlatform": ["Visual Studio Code", "Cursor", "Windsurf", "VSCodium"],
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": ["macOS", "Linux", "Windows (WSL)"],
+      "license": "https://spdx.org/licenses/MIT.html",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "publisher": {"@type": "Organization", "name": "DontPayFull", "url": "https://www.dontpayfull.com"},
+      "sameAs": [
+        "https://github.com/dontpayfull/ai-terminal-sessions",
+        "https://marketplace.visualstudio.com/items?itemName=visul.terminal-sessions",
+        "https://open-vsx.org/extension/visul/terminal-sessions"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "DontPayFull", "item": "https://www.dontpayfull.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Labs", "item": "https://www.dontpayfull.com/labs/"},
+        {"@type": "ListItem", "position": 3, "name": "Terminal Sessions", "item": "https://www.dontpayfull.com/labs/terminal-sessions/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand"><a href="/labs/terminal-sessions/"><img src="/labs/terminal-sessions/img/icon.png" width="30" height="30" alt="">Terminal Sessions</a><small><a href="/labs/">by DontPayFull Labs</a></small></div>
+  <nav aria-label="Main">
+    <a href="#install">Install</a>
+    <a class="hide-sm" href="#faq">Questions</a>
+    <a class="with-ico" href="https://github.com/dontpayfull/ai-terminal-sessions"><svg class="ico" aria-hidden="true"><use href="/labs/assets/icons.svg#github"/></svg>GitHub</a>
+  </nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <h1>Your AI agents keep working,<br><span>even when the editor closes.</span></h1>
+  <p class="lead">A VS Code and Cursor extension. Its terminals run in tmux, and the sidebar shows which agent is working, which one waits for you, and what each one said last.</p>
+  <div class="cta">
+    <a class="btn primary" href="#install">Install</a>
+    <a class="btn ghost" href="https://github.com/dontpayfull/ai-terminal-sessions"><svg class="ico" aria-hidden="true"><use href="/labs/assets/icons.svg#github"/></svg>View on GitHub</a>
+  </div>
+  <p class="note">Free and open source · Claude Code, Codex, Antigravity, Grok and OpenCode · macOS, Linux, WSL, Remote-SSH</p>
+  <img class="shot" src="/labs/terminal-sessions/img/sidebar.webp" width="1280" height="800" alt="The editor with the Terminal Sessions sidebar: one Claude session running the tests, one waiting for an answer, and the terminal tab list with four agents and three servers grouped by separators" fetchpriority="high">
+</div>
+
+<section><div class="wrap">
+  <h2>What you get</h2>
+  <div class="uses">
+    <div class="use">
+      <figure class="dark"><img src="/labs/terminal-sessions/img/survives-quit.webp" width="960" height="648" alt="Claude works in a persistent session, the editor quits, and after reopening the tab is back and the agent has finished" loading="lazy"></figure>
+      <div><h3>Sessions that outlive the editor</h3><p>Quit the editor, reload the window, let it crash. The agent, the dev server and the migration keep running in tmux. Reopen the workspace and each tab comes back where it was.</p></div>
+    </div>
+    <div class="use">
+      <figure class="dark"><img src="/labs/terminal-sessions/img/sidebar-states.webp" width="420" height="370" alt="Sidebar rows: a session running Bash, a stopped one, one with no terminal attached, idle, waiting input, a plain shell and one working" loading="lazy"></figure>
+      <div><h3>Know which agent needs you</h3><p>The sidebar row says working, waiting for you, done or failed. The terminal tab spins while the agent works and turns green when it is your turn. A notification tells you when a turn ends or an agent blocks on a permission.</p></div>
+    </div>
+    <div class="use">
+      <figure class="dark"><img src="/labs/terminal-sessions/img/view-conversation.webp" width="860" height="588" alt="View Conversation: a Claude transcript rendered as a document with your turns and the answers" loading="lazy"></figure>
+      <div><h3>Every past conversation, searchable</h3><p>Search every agent's conversations by title, and Claude's by what you wrote and what Claude answered. Read a Claude conversation as a document, rename it, resume it in a click.</p></div>
+    </div>
+    <div class="use">
+      <figure class="dark"><img src="/labs/terminal-sessions/img/sidebar-folders.webp" width="420" height="371" alt="A workspace with the Notes, Tags, Open Sessions and Recent Sessions folders, and a custom Background jobs folder" loading="lazy"></figure>
+      <div><h3>Organized your way</h3><p>Folders, favorites, notes per session, tags that start and stop a set of sessions together, and separators for long tab lists.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="survives"><div class="wrap">
+  <h2>What survives what</h2>
+  <p class="sub">Each persistent terminal is a session on a tmux server that runs apart from the editor.</p>
+  <table class="install">
+    <caption class="sr-only">What happens to a session on each event</caption>
+    <tr><th scope="row">Close a tab</th><td>Keeps running in the background. Click its row to reattach.</td></tr>
+    <tr><th scope="row">Reload the window</th><td>Keeps running. Tabs reconnect.</td></tr>
+    <tr><th scope="row">Quit the editor</th><td>Keeps running. Reopen the workspace and resume them all.</td></tr>
+    <tr><th scope="row">Restart Session</th><td>A fresh shell under the same name; the agent resumes its conversation.</td></tr>
+    <tr><th scope="row">Kill Session</th><td>Ends it. The row moves to Killed Sessions and can be restored.</td></tr>
+    <tr><th scope="row">Machine reboot</th><td>Processes end. On the next open, one click recreates the sessions and resumes each conversation it can find.</td></tr>
+  </table>
+</div></section>
+
+<section id="agents"><div class="wrap">
+  <h2>Five agents, one sidebar</h2>
+  <p class="sub">The same live state, context use, history and resume for each. Codex, Antigravity, Grok and OpenCode turn on when their CLI is installed.</p>
+  <table class="install">
+    <caption class="sr-only">What each agent needs and how it resumes</caption>
+    <thead><tr><th scope="col">Agent</th><th scope="col">Setup for live state</th><th scope="col">Resumes with</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Claude Code</th><td>hooks, one command</td><td><code>claude --resume &lt;id&gt;</code></td></tr>
+      <tr><th scope="row">Codex</th><td>hooks, one command</td><td><code>codex resume &lt;id&gt;</code></td></tr>
+      <tr><th scope="row">Antigravity</th><td>hooks and its status line, one command</td><td><code>agy --conversation &lt;id&gt;</code></td></tr>
+      <tr><th scope="row">Grok</th><td>nothing to install</td><td><code>grok -r &lt;id&gt;</code></td></tr>
+      <tr><th scope="row">OpenCode</th><td>a plugin, same command</td><td><code>opencode -s &lt;id&gt;</code></td></tr>
+    </tbody>
+  </table>
+  <p class="small">Fork a conversation into a parallel branch on Claude Code and OpenCode. Switch any session to its agent's auto-approve mode and back, on the same conversation.</p>
+</div></section>
+
+<section id="install"><div class="wrap">
+  <h2>Install</h2>
+  <p class="sub">It needs VS Code 1.98 or newer (or Cursor, Windsurf, VSCodium on that base) and tmux on the machine where the workspace runs.</p>
+  <table class="install">
+    <caption class="sr-only">Where to install Terminal Sessions for each editor</caption>
+    <tr><th scope="row">VS Code</th><td><a href="https://marketplace.visualstudio.com/items?itemName=visul.terminal-sessions">VS Code Marketplace</a><br><code>code --install-extension visul.terminal-sessions</code></td></tr>
+    <tr><th scope="row">Cursor, Windsurf, VSCodium</th><td><a href="https://open-vsx.org/extension/visul/terminal-sessions">Open VSX</a><br><code>cursor --install-extension visul.terminal-sessions</code></td></tr>
+    <tr><th scope="row">tmux</th><td><code>brew install tmux</code> (macOS)<br><code>sudo apt install tmux</code> (Debian, Ubuntu) or <code>sudo dnf install tmux</code> (Fedora)</td></tr>
+  </table>
+  <ol class="steps" role="list">
+    <li>
+      <h3><span class="sr-only">Step 1: </span>Open a persistent terminal</h3>
+      <p><strong>Terminal Sessions</strong> sits in the Explorer sidebar. Click <strong>Open a Persistent Terminal</strong>, or <strong>Make + Open Persistent Sessions</strong> so every <code>+</code> in the terminal panel opens one.</p>
+    </li>
+    <li>
+      <h3><span class="sr-only">Step 2: </span>Start your agent</h3>
+      <p>Run <code>claude</code>, <code>codex</code>, <code>agy</code>, <code>grok</code> or <code>opencode</code> in it, as you always do.</p>
+    </li>
+    <li>
+      <h3><span class="sr-only">Step 3: </span>Turn on live state</h3>
+      <p>Run <strong>Terminal Sessions: Install AI Agent Hooks</strong> from the Command Palette. It adds hook entries for Claude Code, Codex and Antigravity and a plugin for OpenCode, and leaves your model and MCP settings alone. A message at first start offers the same.</p>
+    </li>
+  </ol>
+  <p class="small">Every feature, command and setting is in the <a href="https://github.com/dontpayfull/ai-terminal-sessions#readme">README</a>.</p>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap narrow">
+  <h2>Questions</h2>
+  <h3>Does it work on Windows?</h3>
+  <p>Through WSL or Remote-SSH, yes: install tmux there and the extension in that window. Native Windows is not supported, because tmux does not run there.</p>
+  <h3>What does it change on my machine?</h3>
+  <p>It keeps its files in <code>~/.terminal-sessions/</code>, including its own tmux config. Your <code>~/.tmux.conf</code> is never edited; the managed config loads it. Agent hooks are added only when you install them, and <strong>Uninstall AI Agent Hooks</strong> removes them.</p>
+  <h3>Does it send data anywhere?</h3>
+  <p>No. It reads the agents' files on your machine and makes no network calls of its own.</p>
+  <h3>What if I uninstall it?</h3>
+  <p>Your sessions are plain tmux: <code>tmux ls</code> lists them and <code>tmux attach</code> opens one from any terminal. The <code>+</code> button opens a plain shell again.</p>
+  <h3>Does it work over SSH?</h3>
+  <p>Yes. It runs on the remote host with tmux there, and notifications reach your local editor without setup on the remote.</p>
+  <h3>What is the license?</h3>
+  <p><a href="https://github.com/dontpayfull/ai-terminal-sessions/blob/main/LICENSE">MIT</a>. Issues and pull requests are welcome on <a href="https://github.com/dontpayfull/ai-terminal-sessions">GitHub</a>.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 DontPayFull · Terminal Sessions is made by the team behind <a href="https://www.dontpayfull.com/">DontPayFull, coupon codes and deals for 20,000+ online stores</a></span>
+  <nav aria-label="Footer">
+    <a href="/labs/">Labs</a>
+    <a href="https://marketplace.visualstudio.com/items?itemName=visul.terminal-sessions">VS Code Marketplace</a>
+    <a href="https://open-vsx.org/extension/visul/terminal-sessions">Open VSX</a>
+    <a href="https://github.com/dontpayfull/ai-terminal-sessions">GitHub</a>
+  </nav>
+</div></footer>
+</body>
+</html>

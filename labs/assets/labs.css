@@ -53,6 +53,9 @@ header.top .wrap { display: flex; align-items: center; gap: 16px; height: 64px; 
 .brand img { width: 30px; height: 30px; }
 .brand img.wordmark { width: auto; height: 28px; }  /* the outlined wordmark draws the I as an I-beam, so it never reads "Alnotate" */
 .brand small { color: var(--muted); font-weight: 500; letter-spacing: 0; }
+.brand a { color: inherit; text-decoration-line: none; }  /* product pages: a div.brand holding the product link and the byline link */
+.brand > a { display: inline-flex; align-items: center; gap: 10px; }  /* logo + name side by side inside the product link */
+.brand small a:hover { text-decoration-line: underline; }
 header.top nav { margin-left: auto; display: flex; gap: 24px; font-size: 15px; }
 header.top nav a { color: var(--ink); }
 
@@ -110,6 +113,7 @@ section p.sub { color: var(--muted); font-size: 18px; margin: 0 0 40px; max-widt
 .use:nth-child(even) { grid-template-columns: 5fr 7fr; }
 .use:nth-child(even) figure { order: 2; }
 .use figure { margin: 0; border-radius: 14px; overflow: hidden; box-shadow: 0 20px 40px -18px rgba(60,30,0,.25), 0 0 0 1px var(--line); background: #fff; }
+.use figure.dark { background: #141414; display: grid; place-items: center; padding: 24px; }  /* dark editor screenshots narrower than the column: centred at their own size */
 .use h3 { font-size: 26px; letter-spacing: -0.02em; margin: 0 0 10px; line-height: 1.2; }
 .use p { color: var(--muted); margin: 0; font-size: 17px; }
 
